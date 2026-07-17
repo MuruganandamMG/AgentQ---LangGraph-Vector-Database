@@ -1,0 +1,13 @@
+
+--- Performance Metrics ---
+Prompt: 82 tokens | Generated: 1021 tokens in 203.84s
+Speed: 5.01 tokens/s (Session Avg: 5.40 tokens/s)
+Context Usage: 1,103 / 40,960 tokens (2.69%)
+---------------------------
+
+
+--- Performance Metrics ---
+Prompt: 29 tokens | Generated: 90 tokens in 6.56s
+Speed: 13.72 tokens/s (Session Avg: 13.72 tokens/s)
+Context Usage: 119 / 40,960 tokens (0.29%)
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU | PyTorch VRAM: 1145.5MB/8187.5MB

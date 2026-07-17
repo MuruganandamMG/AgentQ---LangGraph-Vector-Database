@@ -1088,3 +1088,61 @@ Memory 1 [Session: sess_0801e37a, Relevance: 0.50]:
 2026-07-16 21:15:30 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
 2026-07-16 21:15:31 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
 2026-07-16 21:15:31 | INFO    | app.graph.nodes:memory_writer_node:444 - Skipping ChromaDB memory injection for CHAT session sess_0d9ea6c6.
+2026-07-17 20:06:45 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 20:07:24 | INFO    | app.tools.registry:register:13 - Registered tool: calculator_tool
+2026-07-17 20:07:24 | INFO    | app.tools.registry:register:13 - Registered tool: read_file_tool
+2026-07-17 20:07:24 | INFO    | app.tools.registry:register:13 - Registered tool: write_file_tool
+2026-07-17 20:07:24 | INFO    | app.tools.registry:register:13 - Registered tool: list_dir_tool
+2026-07-17 20:07:24 | INFO    | app.tools.registry:register:13 - Registered tool: python_exec_tool
+2026-07-17 20:07:24 | INFO    | app.tools.registry:register:13 - Registered tool: web_search_tool
+2026-07-17 20:07:24 | INFO    | app.tools.registry:register:13 - Registered tool: web_page_reader_tool
+2026-07-17 20:07:24 | INFO    | app.tools.registry:register:13 - Registered tool: pdf_reader_tool
+2026-07-17 20:07:24 | INFO    | app.tools.registry:register:13 - Registered tool: csv_analyzer_tool
+2026-07-17 20:07:24 | INFO    | app.llm.qwen_client:__init__:30 - Loading local Qwen model from D:\AI\Models\Qwen3-0.6B on cuda
+2026-07-17 20:07:27 | INFO    | app.llm.qwen_client:__init__:45 - Local Qwen model loaded successfully.
+2026-07-17 20:07:27 | INFO    | app.memory.embeddings:__init__:11 - Loading embedding model BAAI/bge-small-en-v1.5 on cuda
+2026-07-17 20:07:33 | INFO    | app.memory.embeddings:__init__:13 - Embedding model loaded successfully.
+2026-07-17 20:08:10 | INFO    | app.graph.builder:build_graph:44 - Building AgentQ LangGraph workflow graph...
+2026-07-17 20:08:10 | INFO    | app.graph.builder:build_graph:98 - LangGraph workflow compiled successfully.
+2026-07-17 20:08:10 | INFO    | app.graph.nodes:execution_router_node:19 - Entering execution router node...
+2026-07-17 20:08:17 | INFO    | app.graph.nodes:execution_router_node:65 - Execution router classified intent as: CHAT
+2026-07-17 20:08:17 | INFO    | app.graph.builder:route_start:21 - Routing to CHAT mode (direct response).
+2026-07-17 20:08:17 | INFO    | app.graph.nodes:direct_response_node:70 - Entering direct response node...
+2026-07-17 20:08:23 | INFO    | app.graph.nodes:direct_response_node:102 - Direct conversational response synthesized.
+2026-07-17 20:08:23 | INFO    | app.graph.nodes:memory_writer_node:420 - Entering memory writer node...
+2026-07-17 20:08:23 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
+2026-07-17 20:08:24 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
+2026-07-17 20:08:24 | INFO    | app.graph.nodes:memory_writer_node:458 - Skipping ChromaDB memory injection for CHAT session sess_f3921e00.
+2026-07-17 20:08:45 | INFO    | app.graph.builder:build_graph:44 - Building AgentQ LangGraph workflow graph...
+2026-07-17 20:08:45 | INFO    | app.graph.builder:build_graph:98 - LangGraph workflow compiled successfully.
+2026-07-17 20:08:45 | INFO    | app.graph.nodes:execution_router_node:19 - Entering execution router node...
+2026-07-17 20:08:49 | INFO    | app.graph.nodes:execution_router_node:65 - Execution router classified intent as: CHAT
+2026-07-17 20:08:49 | INFO    | app.graph.builder:route_start:21 - Routing to CHAT mode (direct response).
+2026-07-17 20:08:49 | INFO    | app.graph.nodes:direct_response_node:70 - Entering direct response node...
+2026-07-17 20:08:55 | INFO    | app.graph.nodes:direct_response_node:102 - Direct conversational response synthesized.
+2026-07-17 20:08:55 | INFO    | app.graph.nodes:memory_writer_node:420 - Entering memory writer node...
+2026-07-17 20:08:55 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
+2026-07-17 20:08:55 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
+2026-07-17 20:08:55 | INFO    | app.graph.nodes:memory_writer_node:458 - Skipping ChromaDB memory injection for CHAT session sess_e8024fc8.
+2026-07-17 20:09:06 | INFO    | app.graph.builder:build_graph:44 - Building AgentQ LangGraph workflow graph...
+2026-07-17 20:09:06 | INFO    | app.graph.builder:build_graph:98 - LangGraph workflow compiled successfully.
+2026-07-17 20:09:06 | INFO    | app.graph.nodes:execution_router_node:19 - Entering execution router node...
+2026-07-17 20:09:15 | INFO    | app.graph.nodes:execution_router_node:65 - Execution router classified intent as: CHAT
+2026-07-17 20:09:15 | INFO    | app.graph.builder:route_start:21 - Routing to CHAT mode (direct response).
+2026-07-17 20:09:15 | INFO    | app.graph.nodes:direct_response_node:70 - Entering direct response node...
+2026-07-17 20:09:24 | INFO    | app.graph.nodes:direct_response_node:102 - Direct conversational response synthesized.
+2026-07-17 20:09:24 | INFO    | app.graph.nodes:memory_writer_node:420 - Entering memory writer node...
+2026-07-17 20:09:24 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
+2026-07-17 20:09:24 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
+2026-07-17 20:09:24 | INFO    | app.graph.nodes:memory_writer_node:458 - Skipping ChromaDB memory injection for CHAT session sess_7118fd66.
+2026-07-17 20:09:32 | INFO    | app.graph.builder:build_graph:44 - Building AgentQ LangGraph workflow graph...
+2026-07-17 20:09:32 | INFO    | app.graph.builder:build_graph:98 - LangGraph workflow compiled successfully.
+2026-07-17 20:09:32 | INFO    | app.graph.nodes:execution_router_node:19 - Entering execution router node...
+2026-07-17 20:09:43 | INFO    | app.graph.nodes:execution_router_node:65 - Execution router classified intent as: CHAT
+2026-07-17 20:09:43 | INFO    | app.graph.builder:route_start:21 - Routing to CHAT mode (direct response).
+2026-07-17 20:09:43 | INFO    | app.graph.nodes:direct_response_node:70 - Entering direct response node...
+2026-07-17 20:09:50 | INFO    | app.graph.nodes:direct_response_node:102 - Direct conversational response synthesized.
+2026-07-17 20:09:50 | INFO    | app.graph.nodes:memory_writer_node:420 - Entering memory writer node...
+2026-07-17 20:09:50 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
+2026-07-17 20:09:50 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
+2026-07-17 20:09:50 | INFO    | app.graph.nodes:memory_writer_node:458 - Skipping ChromaDB memory injection for CHAT session sess_b3e363cb.

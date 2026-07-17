@@ -1146,3 +1146,157 @@ Memory 1 [Session: sess_0801e37a, Relevance: 0.50]:
 2026-07-17 20:09:50 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
 2026-07-17 20:09:50 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
 2026-07-17 20:09:50 | INFO    | app.graph.nodes:memory_writer_node:458 - Skipping ChromaDB memory injection for CHAT session sess_b3e363cb.
+2026-07-17 21:46:16 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:46:24 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: calculator_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: read_file_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: write_file_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: list_dir_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: python_exec_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: calculator_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: read_file_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: write_file_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: list_dir_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: python_exec_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: web_search_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: web_page_reader_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: pdf_reader_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: csv_analyzer_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: web_search_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: web_page_reader_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: pdf_reader_tool
+2026-07-17 21:47:15 | INFO    | app.tools.registry:register:13 - Registered tool: csv_analyzer_tool
+2026-07-17 21:47:15 | INFO    | app.llm.qwen_client:__init__:30 - Loading local Qwen model from D:\AI\Models\Qwen3-0.6B on cuda
+2026-07-17 21:47:15 | INFO    | app.llm.qwen_client:__init__:30 - Loading local Qwen model from D:\AI\Models\Qwen3-0.6B on cuda
+2026-07-17 21:48:09 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:48:09 | INFO    | app.llm.qwen_client:__init__:30 - Loading local Qwen model from D:\AI\Models\Qwen3-0.6B on cuda
+2026-07-17 21:48:13 | INFO    | app.llm.qwen_client:__init__:45 - Local Qwen model loaded successfully.
+2026-07-17 21:48:43 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:48:56 | INFO    | app.tools.registry:register:13 - Registered tool: calculator_tool
+2026-07-17 21:48:56 | INFO    | app.tools.registry:register:13 - Registered tool: read_file_tool
+2026-07-17 21:48:56 | INFO    | app.tools.registry:register:13 - Registered tool: write_file_tool
+2026-07-17 21:48:56 | INFO    | app.tools.registry:register:13 - Registered tool: list_dir_tool
+2026-07-17 21:48:56 | INFO    | app.tools.registry:register:13 - Registered tool: python_exec_tool
+2026-07-17 21:48:56 | INFO    | app.tools.registry:register:13 - Registered tool: web_search_tool
+2026-07-17 21:48:56 | INFO    | app.tools.registry:register:13 - Registered tool: web_page_reader_tool
+2026-07-17 21:48:56 | INFO    | app.tools.registry:register:13 - Registered tool: pdf_reader_tool
+2026-07-17 21:48:56 | INFO    | app.tools.registry:register:13 - Registered tool: csv_analyzer_tool
+2026-07-17 21:48:56 | INFO    | app.llm.qwen_client:__init__:30 - Loading local Qwen model from D:\AI\Models\Qwen3-0.6B on cuda
+2026-07-17 21:48:58 | INFO    | app.llm.qwen_client:__init__:45 - Local Qwen model loaded successfully.
+2026-07-17 21:48:58 | INFO    | app.memory.embeddings:__init__:11 - Loading embedding model BAAI/bge-small-en-v1.5 on cuda
+2026-07-17 21:49:14 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:49:14 | INFO    | app.memory.embeddings:__init__:11 - Loading embedding model BAAI/bge-small-en-v1.5 on cuda
+2026-07-17 21:49:24 | INFO    | app.memory.embeddings:__init__:13 - Embedding model loaded successfully.
+2026-07-17 21:49:24 | INFO    | app.memory.embeddings:__init__:13 - Embedding model loaded successfully.
+2026-07-17 21:49:47 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:50:19 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:50:30 | INFO    | app.tools.registry:register:13 - Registered tool: calculator_tool
+2026-07-17 21:50:30 | INFO    | app.tools.registry:register:13 - Registered tool: read_file_tool
+2026-07-17 21:50:30 | INFO    | app.tools.registry:register:13 - Registered tool: write_file_tool
+2026-07-17 21:50:30 | INFO    | app.tools.registry:register:13 - Registered tool: list_dir_tool
+2026-07-17 21:50:30 | INFO    | app.tools.registry:register:13 - Registered tool: python_exec_tool
+2026-07-17 21:50:30 | INFO    | app.tools.registry:register:13 - Registered tool: web_search_tool
+2026-07-17 21:50:30 | INFO    | app.tools.registry:register:13 - Registered tool: web_page_reader_tool
+2026-07-17 21:50:30 | INFO    | app.tools.registry:register:13 - Registered tool: pdf_reader_tool
+2026-07-17 21:50:30 | INFO    | app.tools.registry:register:13 - Registered tool: csv_analyzer_tool
+2026-07-17 21:50:30 | INFO    | app.llm.qwen_client:__init__:30 - Loading local Qwen model from D:\AI\Models\Qwen3-0.6B on cuda
+2026-07-17 21:50:33 | INFO    | app.llm.qwen_client:__init__:45 - Local Qwen model loaded successfully.
+2026-07-17 21:50:33 | INFO    | app.memory.embeddings:__init__:11 - Loading embedding model BAAI/bge-small-en-v1.5 on cuda
+2026-07-17 21:50:40 | INFO    | app.memory.embeddings:__init__:13 - Embedding model loaded successfully.
+2026-07-17 21:50:44 | INFO    | app.graph.builder:build_graph:44 - Building AgentQ LangGraph workflow graph...
+2026-07-17 21:50:45 | INFO    | app.graph.builder:build_graph:98 - LangGraph workflow compiled successfully.
+2026-07-17 21:50:45 | INFO    | app.graph.nodes:execution_router_node:19 - Entering execution router node...
+2026-07-17 21:50:45 | INFO    | app.graph.nodes:execution_router_node:33 - Fast-path conversational intent detected.
+2026-07-17 21:50:45 | INFO    | app.graph.builder:route_start:21 - Routing to CHAT mode (direct response).
+2026-07-17 21:50:45 | INFO    | app.graph.nodes:direct_response_node:70 - Entering direct response node...
+2026-07-17 21:50:54 | INFO    | app.graph.nodes:direct_response_node:102 - Direct conversational response synthesized.
+2026-07-17 21:50:54 | INFO    | app.graph.nodes:memory_writer_node:420 - Entering memory writer node...
+2026-07-17 21:50:54 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
+2026-07-17 21:50:55 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
+2026-07-17 21:50:55 | INFO    | app.graph.nodes:memory_writer_node:458 - Skipping ChromaDB memory injection for CHAT session sess_e4f6e25b.
+2026-07-17 21:52:42 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:52:51 | INFO    | app.tools.registry:register:13 - Registered tool: calculator_tool
+2026-07-17 21:52:51 | INFO    | app.tools.registry:register:13 - Registered tool: read_file_tool
+2026-07-17 21:52:51 | INFO    | app.tools.registry:register:13 - Registered tool: write_file_tool
+2026-07-17 21:52:51 | INFO    | app.tools.registry:register:13 - Registered tool: list_dir_tool
+2026-07-17 21:52:51 | INFO    | app.tools.registry:register:13 - Registered tool: python_exec_tool
+2026-07-17 21:52:51 | INFO    | app.tools.registry:register:13 - Registered tool: web_search_tool
+2026-07-17 21:52:51 | INFO    | app.tools.registry:register:13 - Registered tool: web_page_reader_tool
+2026-07-17 21:52:51 | INFO    | app.tools.registry:register:13 - Registered tool: pdf_reader_tool
+2026-07-17 21:52:51 | INFO    | app.tools.registry:register:13 - Registered tool: csv_analyzer_tool
+2026-07-17 21:52:51 | INFO    | app.llm.qwen_client:__init__:30 - Loading local Qwen model from D:\AI\Models\Qwen3-0.6B on cuda
+2026-07-17 21:52:53 | INFO    | app.llm.qwen_client:__init__:45 - Local Qwen model loaded successfully.
+2026-07-17 21:52:53 | INFO    | app.memory.embeddings:__init__:11 - Loading embedding model BAAI/bge-small-en-v1.5 on cuda
+2026-07-17 21:52:59 | INFO    | app.memory.embeddings:__init__:13 - Embedding model loaded successfully.
+2026-07-17 21:53:15 | INFO    | app.graph.builder:build_graph:44 - Building AgentQ LangGraph workflow graph...
+2026-07-17 21:53:15 | INFO    | app.graph.builder:build_graph:98 - LangGraph workflow compiled successfully.
+2026-07-17 21:53:15 | INFO    | app.graph.nodes:execution_router_node:19 - Entering execution router node...
+2026-07-17 21:53:15 | INFO    | app.graph.nodes:execution_router_node:33 - Fast-path conversational intent detected.
+2026-07-17 21:53:15 | INFO    | app.graph.builder:route_start:21 - Routing to CHAT mode (direct response).
+2026-07-17 21:53:15 | INFO    | app.graph.nodes:direct_response_node:70 - Entering direct response node...
+2026-07-17 21:53:23 | INFO    | app.graph.nodes:direct_response_node:131 - Direct conversational response synthesized.
+2026-07-17 21:53:23 | INFO    | app.graph.nodes:memory_writer_node:449 - Entering memory writer node...
+2026-07-17 21:53:23 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
+2026-07-17 21:53:23 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
+2026-07-17 21:53:23 | INFO    | app.graph.nodes:memory_writer_node:487 - Skipping ChromaDB memory injection for CHAT session sess_42e71f9f.
+2026-07-17 21:53:38 | INFO    | app.graph.builder:build_graph:44 - Building AgentQ LangGraph workflow graph...
+2026-07-17 21:53:38 | INFO    | app.graph.builder:build_graph:98 - LangGraph workflow compiled successfully.
+2026-07-17 21:53:38 | INFO    | app.graph.nodes:execution_router_node:19 - Entering execution router node...
+2026-07-17 21:53:38 | INFO    | app.graph.nodes:execution_router_node:33 - Fast-path conversational intent detected.
+2026-07-17 21:53:38 | INFO    | app.graph.builder:route_start:21 - Routing to CHAT mode (direct response).
+2026-07-17 21:53:38 | INFO    | app.graph.nodes:direct_response_node:70 - Entering direct response node...
+2026-07-17 21:53:46 | INFO    | app.graph.nodes:direct_response_node:131 - Direct conversational response synthesized.
+2026-07-17 21:53:46 | INFO    | app.graph.nodes:memory_writer_node:449 - Entering memory writer node...
+2026-07-17 21:53:46 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
+2026-07-17 21:53:46 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
+2026-07-17 21:53:46 | INFO    | app.graph.nodes:memory_writer_node:487 - Skipping ChromaDB memory injection for CHAT session sess_42e71f9f.
+2026-07-17 21:53:52 | INFO    | app.graph.builder:build_graph:44 - Building AgentQ LangGraph workflow graph...
+2026-07-17 21:53:52 | INFO    | app.graph.builder:build_graph:98 - LangGraph workflow compiled successfully.
+2026-07-17 21:53:52 | INFO    | app.graph.nodes:execution_router_node:19 - Entering execution router node...
+2026-07-17 21:53:52 | INFO    | app.graph.nodes:execution_router_node:33 - Fast-path conversational intent detected.
+2026-07-17 21:53:52 | INFO    | app.graph.builder:route_start:21 - Routing to CHAT mode (direct response).
+2026-07-17 21:53:52 | INFO    | app.graph.nodes:direct_response_node:70 - Entering direct response node...
+2026-07-17 21:53:58 | INFO    | app.graph.nodes:direct_response_node:131 - Direct conversational response synthesized.
+2026-07-17 21:53:58 | INFO    | app.graph.nodes:memory_writer_node:449 - Entering memory writer node...
+2026-07-17 21:53:58 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
+2026-07-17 21:53:58 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
+2026-07-17 21:53:58 | INFO    | app.graph.nodes:memory_writer_node:487 - Skipping ChromaDB memory injection for CHAT session sess_42e71f9f.
+2026-07-17 21:56:34 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:56:44 | INFO    | app.tools.registry:register:13 - Registered tool: calculator_tool
+2026-07-17 21:56:44 | INFO    | app.tools.registry:register:13 - Registered tool: read_file_tool
+2026-07-17 21:56:44 | INFO    | app.tools.registry:register:13 - Registered tool: write_file_tool
+2026-07-17 21:56:44 | INFO    | app.tools.registry:register:13 - Registered tool: list_dir_tool
+2026-07-17 21:56:44 | INFO    | app.tools.registry:register:13 - Registered tool: python_exec_tool
+2026-07-17 21:56:44 | INFO    | app.tools.registry:register:13 - Registered tool: web_search_tool
+2026-07-17 21:56:44 | INFO    | app.tools.registry:register:13 - Registered tool: web_page_reader_tool
+2026-07-17 21:56:44 | INFO    | app.tools.registry:register:13 - Registered tool: pdf_reader_tool
+2026-07-17 21:56:44 | INFO    | app.tools.registry:register:13 - Registered tool: csv_analyzer_tool
+2026-07-17 21:56:44 | INFO    | app.llm.qwen_client:__init__:30 - Loading local Qwen model from D:\AI\Models\Qwen3-0.6B on cuda
+2026-07-17 21:56:45 | INFO    | app.llm.qwen_client:__init__:45 - Local Qwen model loaded successfully.
+2026-07-17 21:56:45 | INFO    | app.memory.embeddings:__init__:11 - Loading embedding model BAAI/bge-small-en-v1.5 on cuda
+2026-07-17 21:56:51 | INFO    | app.memory.embeddings:__init__:13 - Embedding model loaded successfully.
+2026-07-17 21:57:38 | INFO    | app.utils:setup_logging:51 - Logging initialized. Log file: D:\AI\Models\logs\agentq.log
+2026-07-17 21:57:47 | INFO    | app.tools.registry:register:13 - Registered tool: calculator_tool
+2026-07-17 21:57:47 | INFO    | app.tools.registry:register:13 - Registered tool: read_file_tool
+2026-07-17 21:57:47 | INFO    | app.tools.registry:register:13 - Registered tool: write_file_tool
+2026-07-17 21:57:47 | INFO    | app.tools.registry:register:13 - Registered tool: list_dir_tool
+2026-07-17 21:57:47 | INFO    | app.tools.registry:register:13 - Registered tool: python_exec_tool
+2026-07-17 21:57:47 | INFO    | app.tools.registry:register:13 - Registered tool: web_search_tool
+2026-07-17 21:57:47 | INFO    | app.tools.registry:register:13 - Registered tool: web_page_reader_tool
+2026-07-17 21:57:47 | INFO    | app.tools.registry:register:13 - Registered tool: pdf_reader_tool
+2026-07-17 21:57:47 | INFO    | app.tools.registry:register:13 - Registered tool: csv_analyzer_tool
+2026-07-17 21:57:47 | INFO    | app.llm.qwen_client:__init__:30 - Loading local Qwen model from D:\AI\Models\Qwen3-0.6B on cuda
+2026-07-17 21:57:49 | INFO    | app.llm.qwen_client:__init__:45 - Local Qwen model loaded successfully.
+2026-07-17 21:57:49 | INFO    | app.memory.embeddings:__init__:11 - Loading embedding model BAAI/bge-small-en-v1.5 on cuda
+2026-07-17 21:57:55 | INFO    | app.memory.embeddings:__init__:13 - Embedding model loaded successfully.
+2026-07-17 21:58:33 | INFO    | app.graph.builder:build_graph:44 - Building AgentQ LangGraph workflow graph...
+2026-07-17 21:58:33 | INFO    | app.graph.builder:build_graph:98 - LangGraph workflow compiled successfully.
+2026-07-17 21:58:33 | INFO    | app.graph.nodes:execution_router_node:19 - Entering execution router node...
+2026-07-17 21:58:45 | INFO    | app.graph.nodes:execution_router_node:65 - Execution router classified intent as: CHAT
+2026-07-17 21:58:45 | INFO    | app.graph.builder:route_start:21 - Routing to CHAT mode (direct response).
+2026-07-17 21:58:45 | INFO    | app.graph.nodes:direct_response_node:70 - Entering direct response node...
+2026-07-17 21:58:56 | INFO    | app.graph.nodes:direct_response_node:131 - Direct conversational response synthesized.
+2026-07-17 21:58:56 | INFO    | app.graph.nodes:memory_writer_node:449 - Entering memory writer node...
+2026-07-17 21:58:56 | INFO    | app.memory.sqlite_store:_init_db:51 - SQLite database tables verified/created successfully.
+2026-07-17 21:58:56 | INFO    | app.memory.chroma_store:__init__:14 - ChromaDB persistent client loaded at D:\AI\Models\chroma_db.
+2026-07-17 21:58:56 | INFO    | app.graph.nodes:memory_writer_node:487 - Skipping ChromaDB memory injection for CHAT session sess_147701d2.

@@ -39,7 +39,7 @@ class QwenChatModel(BaseChatModel):
         self._model = AutoModelForCausalLM.from_pretrained(
             self.model_path,
             device_map=self.device,
-            torch_dtype=torch.float16 if self.device == "cuda" else torch.float32,
+            dtype=torch.float16 if self.device == "cuda" else torch.float32,
             trust_remote_code=True
         )
         logger.info("Local Qwen model loaded successfully.")

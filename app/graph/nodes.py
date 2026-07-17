@@ -89,16 +89,45 @@ async def direct_response_node(state: AgentState) -> Dict[str, Any]:
     llm = get_llm()
     
     from app.utils import console
-    console.print("\n[bold cyan]AgentQ (Streaming):[/bold cyan] ", end="")
+    console.print("[bold cyan]AgentQ:[/bold cyan] ", end="")
     
     full_response = ""
+    in_think = False
+    buffer = ""
+    
     for chunk in llm.stream(messages):
         content = chunk.content
         if content:
-            print(content, end="", flush=True)
+            buffer += content
             full_response += content
             
-    print("\n")
+            if not in_think:
+                if "<think>" in buffer:
+                    parts = buffer.split("<think>", 1)
+                    if parts[0]:
+                        console.print(parts[0], end="")
+                    buffer = "<think>" + parts[1]
+                    in_think = True
+                else:
+                    if "<" in buffer:
+                        idx = buffer.rfind("<")
+                        if idx > 0:
+                            console.print(buffer[:idx], end="")
+                            buffer = buffer[idx:]
+                    else:
+                        console.print(buffer, end="")
+                        buffer = ""
+            
+            if in_think:
+                if "</think>" in buffer:
+                    parts = buffer.split("</think>", 1)
+                    buffer = parts[1].lstrip()
+                    in_think = False
+                    
+    if buffer and not in_think:
+        console.print(buffer, end="")
+            
+    console.print("\n")
     logger.info("Direct conversational response synthesized.")
     
     from langchain_core.messages import AIMessage
